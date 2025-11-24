@@ -1,0 +1,6 @@
+# Пример scrape-job для Prometheus (если используешь простой chart):
+#
+# - job_name: "sentiment-app"
+#   metrics_path: "/metrics"
+#   static_configs:
+#   - targets: ["sentiment-svc.default.svc.cluster.local:80"]
